@@ -1,0 +1,12 @@
+# Fictional one-day network. Quantities are crates. Costs are INR per crate.
+supply Kanpur 800
+supply Prayagraj 400
+supply Lucknow 500
+demand Varanasi 1000
+demand Gorakhpur 600
+lane Kanpur Varanasi 800 15
+lane Kanpur Gorakhpur 600 16
+lane Prayagraj Varanasi 400 10
+lane Prayagraj Gorakhpur 400 30
+lane Lucknow Varanasi 500 20
+lane Lucknow Gorakhpur 0 12
